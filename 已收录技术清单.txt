@@ -1,0 +1,39 @@
+已收录技术清单 - AI自动化渗透测试技术
+最后更新日期: 2026.07.10
+收录总数: 30
+
+格式: [技术编号] | ATT&CK阶段 | 技术英文名称 | 技术中文名称 | 首次收录日期
+
+========================================
+
+[TECH-001] | 侦察(Reconnaissance) | Multi-Agent Automated OSINT Reconnaissance | 多智能体自动化OSINT侦察 | 2026.07.10
+[TECH-002] | 侦察(Reconnaissance) | AI-Assisted Attack Surface Mapping | AI辅助攻击面自动映射 | 2026.07.10
+[TECH-003] | 资源开发(Resource Development) | AI Synthetic Identity Generation | AI合成身份生成 | 2026.07.10
+[TECH-004] | 资源开发(Resource Development) | AI-Assisted Phishing Infrastructure Automation | AI辅助钓鱼基础设施自动化 | 2026.07.10
+[TECH-005] | 初始访问(Initial Access) | LLM-Powered Spear Phishing | LLM赋能鱼叉式钓鱼 | 2026.07.10
+[TECH-006] | 初始访问(Initial Access) | AI Deepfake Voice Phishing (Vishing) | AI深度伪造语音钓鱼 | 2026.07.10
+[TECH-007] | 初始访问(Initial Access) | AI-Assisted Vulnerability Weaponization | AI辅助漏洞武器化 | 2026.07.10
+[TECH-008] | 初始访问(Initial Access) | Prompt Injection-Driven Initial Access | 提示注入驱动初始访问 | 2026.07.10
+[TECH-009] | 执行(Execution) | Multi-Agent Autonomous Penetration Execution | 多智能体自主渗透执行 | 2026.07.10
+[TECH-010] | 执行(Execution) | AI-Driven Browser Automation Business Logic Pentesting | AI驱动浏览器自动化业务逻辑渗透 | 2026.07.10
+[TECH-011] | 执行(Execution) | Adaptive Exploit Chain Generation | 自适应漏洞利用链生成 | 2026.07.10
+[TECH-012] | 持久化(Persistence) | AI Development Platform Exploitation for Persistence | AI开发平台漏洞利用持久化 | 2026.07.10
+[TECH-013] | 持久化(Persistence) | LLMJacking Cloud AI Model Hijacking | LLMJacking云AI模型劫持 | 2026.07.10
+[TECH-014] | 权限提升(Privilege Escalation) | GPU Workload Privilege Escalation | GPU工作负载权限提升 | 2026.07.10
+[TECH-015] | 权限提升(Privilege Escalation) | AI Agent IAM Role Impersonation Escalation | AI代理IAM角色模拟提权 | 2026.07.10
+[TECH-016] | 防御规避(Defense Evasion) | LLM Semantic-Level Code Rewriting for EDR Evasion | LLM语义级代码重写免杀 | 2026.07.10
+[TECH-017] | 防御规避(Defense Evasion) | AI-Generated Polymorphic Malware (Vibeware) | AI生成多态恶意软件(Vibeware) | 2026.07.10
+[TECH-018] | 防御规避(Defense Evasion) | AI-Obfuscated DNS Tunneling | AI混淆DNS隧道 | 2026.07.10
+[TECH-019] | 凭据访问(Credential Access) | AI-Driven MFA Bypass Automation | AI驱动MFA绕过自动化 | 2026.07.10
+[TECH-020] | 凭据访问(Credential Access) | Prompt Injection Credential Theft | 提示注入凭据窃取 | 2026.07.10
+[TECH-021] | 发现(Discovery) | AI-Powered Internal Network Asset Discovery & Classification | AI驱动内网资产自动发现与分类 | 2026.07.10
+[TECH-022] | 发现(Discovery) | AI-Driven Vulnerability Prioritization | AI驱动漏洞优先级评估 | 2026.07.10
+[TECH-023] | 横向移动(Lateral Movement) | AI-Driven Lateral Movement Path Planning | AI驱动横向移动路径自动规划 | 2026.07.10
+[TECH-024] | 横向移动(Lateral Movement) | AI-Assisted Active Directory Attack Automation | AI辅助Active Directory攻击自动化 | 2026.07.10
+[TECH-025] | 收集(Collection) | AI-Driven Sensitive Data Auto-Identification & Collection | AI驱动敏感数据自动识别与收集 | 2026.07.10
+[TECH-026] | 命令与控制(C2) | Cloud AI API as C2 Channel | 云端AI API作为C2通道 | 2026.07.10
+[TECH-027] | 命令与控制(C2) | AI Adaptive C2 Traffic Obfuscation | AI自适应C2流量混淆 | 2026.07.10
+[TECH-028] | 数据渗出(Exfiltration) | Prompt Injection Data Exfiltration | 提示注入数据渗出 | 2026.07.10
+[TECH-029] | 数据渗出(Exfiltration) | AI-Encoded Stealthy Exfiltration Channel | AI编码隐蔽渗出通道 | 2026.07.10
+[TECH-030] | 影响(Impact) | AI-Assisted Ransomware Rapid Development | AI辅助勒索软件快速开发 | 2026.07.10
+[TECH-031] | 影响(Impact) | AI Deepfake Disinformation Attacks | AI深度伪造虚假信息攻击 | 2026.07.10
