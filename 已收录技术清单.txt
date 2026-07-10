@@ -1,0 +1,229 @@
+================================================================================
+                        已收录技术清单
+================================================================================
+创建日期: 2026-07-11
+技术总数: 36
+最后更新: 2026-07-11
+================================================================================
+
+【侦察 Reconnaissance】
+--------------------------------------------------------------------------------
+1. AI驱动的目标画像自动化 (AI-Powered Target Profiling Automation)
+   首次收录: 2026-07-11
+   来源类型: 厂商公告
+   来源链接: https://blog.eclecticiq.com/the-ai-arms-race-how-adversaries-are-weaponizing-ai-for-speed-and-scale
+
+2. AI自动化钓鱼基础设施构建 (Automated Phishing Infrastructure Development via AI Agents)
+   首次收录: 2026-07-11
+   来源类型: 安全会议
+   来源链接: https://www.xorlab.com/en/blog/its-cyber-week-in-las-vegas-impressions-from-black-hat-bsideslv-and-def-con
+
+3. 多智能体协同攻击面测绘 (Multi-Agent Collaborative Attack Surface Mapping)
+   首次收录: 2026-07-11
+   来源类型: GitHub项目
+   来源链接: https://github.com/vxcontrol/pentagi
+
+【资源开发 Resource Development】
+--------------------------------------------------------------------------------
+4. AI生成深度伪造钓鱼内容 (AI-Generated Deepfake Phishing Content)
+   首次收录: 2026-07-11
+   来源类型: 厂商公告
+   来源链接: https://www.crowdstrike.com/en-us/blog/ai-vs-ai-cybersecurity-arms-race/
+
+5. AI驱动的漏洞武器化加速 (AI-Driven Exploit Weaponization Acceleration)
+   首次收录: 2026-07-11
+   来源类型: 媒体报道
+   来源链接: https://dailysecurityreview.com/cyber-security/hackers-turn-to-hexstrike-ai-to-accelerate-exploitation-of-n-day-flaws/
+
+6. AI辅助零日漏洞发现 (AI-Assisted Zero-Day Vulnerability Discovery)
+   首次收录: 2026-07-11
+   来源类型: 厂商公告
+   来源链接: https://blog.google/technology/safety-security/cybersecurity-updates-summer-2025/
+
+【初始访问 Initial Access】
+--------------------------------------------------------------------------------
+7. 针对性提示件攻击 (Targeted Promptware Attack)
+   首次收录: 2026-07-11
+   来源类型: 安全会议
+   来源链接: https://techintelpro.com/news/cybersecurity/ai/safebreach-labs-to-present-ai-and-windows-vulnerabilities-at-black-hat-usa-2025-def-con-33
+
+8. AI助手间接提示注入攻击 (Indirect Prompt Injection via AI Assistants)
+   首次收录: 2026-07-11
+   来源类型: 安全会议
+   来源链接: https://www.securitylab.ru/blog/company/kaspersky/356031.php
+
+9. 恶意LLM对话式信息窃取 (Malicious LLM Conversational Information Theft)
+   首次收录: 2026-07-11
+   来源类型: 论文
+   来源链接: https://www.usenix.org/conference/usenixsecurity25/presentation/zhan
+
+【执行 Execution】
+--------------------------------------------------------------------------------
+10. AI动态载荷生成 (AI Dynamic Payload Generation)
+    首次收录: 2026-07-11
+    来源类型: 厂商公告
+    来源链接: https://www.crowdstrike.com/en-us/blog/ai-vs-ai-cybersecurity-arms-race/
+
+11. AI编译执行规避 (AI Compiled Execution Evasion)
+    首次收录: 2026-07-11
+    来源类型: 厂商公告
+    来源链接: https://www.crowdstrike.com/en-us/blog/ai-vs-ai-cybersecurity-arms-race/
+
+12. AI自主决策移动恶意软件 (AI-Autonomous Mobile Malware)
+    首次收录: 2026-07-11
+    来源类型: 厂商公告
+    来源链接: https://blog.csdn.net/safetybug/article/details/161035904
+
+【持久化 Persistence】
+--------------------------------------------------------------------------------
+13. AI驱动的Webshell自动部署 (AI-Driven Webshell Automated Deployment)
+    首次收录: 2026-07-11
+    来源类型: 媒体报道
+    来源链接: https://dailysecurityreview.com/cyber-security/hackers-turn-to-hexstrike-ai-to-accelerate-exploitation-of-n-day-flaws/
+
+【权限提升 Privilege Escalation】
+--------------------------------------------------------------------------------
+14. AI代理自动化权限提升 (AI Agent Automated Privilege Escalation)
+    首次收录: 2026-07-11
+    来源类型: 媒体报道
+    来源链接: https://blog.csdn.net/weixin_42376192/article/details/156123432
+
+15. GPU工作负载配置错误利用 (GPU Workload Misconfiguration Exploitation)
+    首次收录: 2026-07-11
+    来源类型: 安全会议
+    来源链接: https://www.wwt.com/blog/the-ai-security-crossroads-black-hat-and-defcon-2025-show-whats-next
+
+【防御规避 Defense Evasion】
+--------------------------------------------------------------------------------
+16. AI文本检测器规避器 (GradEscape AI Text Detector Evader)
+    首次收录: 2026-07-11
+    来源类型: 论文
+    来源链接: http://arc.zju.edu.cn/2025/0626/c62503a3064867/page.htm
+
+17. AI混淆DNS隧道 (AI-Obfuscated DNS Tunneling)
+    首次收录: 2026-07-11
+    来源类型: 安全会议
+    来源链接: https://www.wwt.com/blog/the-ai-security-crossroads-black-hat-and-defcon-2025-show-whats-next
+
+18. AI动态TTP模仿 (AI Dynamic TTP Mimicry)
+    首次收录: 2026-07-11
+    来源类型: 厂商公告
+    来源链接: https://www.crowdstrike.com/en-us/blog/ai-vs-ai-cybersecurity-arms-race/
+
+19. 数据投毒降低检测准确率 (Data Poisoning for Detection Accuracy Reduction)
+    首次收录: 2026-07-11
+    来源类型: 安全会议
+    来源链接: https://www.wwt.com/blog/the-ai-security-crossroads-black-hat-and-defcon-2025-show-whats-next
+
+【凭据访问 Credential Access】
+--------------------------------------------------------------------------------
+20. AI驱动的凭据自动收割 (AI-Driven Automated Credential Harvesting)
+    首次收录: 2026-07-11
+    来源类型: GitHub项目
+    来源链接: https://specterforge.com/
+
+21. 提示词窃取攻击 (Prompt Stealing Attack / PRSA)
+    首次收录: 2026-07-11
+    来源类型: 论文
+    来源链接: http://arc.zju.edu.cn/2025/0626/c62503a3064867/page.htm
+
+22. LLM内部状态反演攻击 (LLM Internal States Inversion Attack)
+    首次收录: 2026-07-11
+    来源类型: 论文
+    来源链接: https://aisecurity-portal.org/literature-database/depth-gives-a-false-sense-of-privacy-llm-internal-states-inversion/
+
+【发现 Discovery】
+--------------------------------------------------------------------------------
+23. AI自主云资产枚举 (AI-Autonomous Cloud Asset Enumeration)
+    首次收录: 2026-07-11
+    来源类型: GitHub项目
+    来源链接: https://specterforge.com/
+
+24. AI业务逻辑漏洞自动发现 (AI Automated Business Logic Vulnerability Discovery)
+    首次收录: 2026-07-11
+    来源类型: 厂商公告
+    来源链接: http://m.toutiao.com/group/7660466499525607988/
+
+【横向移动 Lateral Movement】
+--------------------------------------------------------------------------------
+25. AI代理自主横向移动 (AI Agent Autonomous Lateral Movement)
+    首次收录: 2026-07-11
+    来源类型: 厂商公告
+    来源链接: https://www.crowdstrike.com/en-us/blog/stop-ai-powered-adversaries-fight-fire-with-fire/
+
+26. AI编排的多目标协同攻击 (AI-Orchestrated Multi-Target Coordinated Attack)
+    首次收录: 2026-07-11
+    来源类型: 厂商公告
+    来源链接: https://www.crowdstrike.com/en-us/blog/stop-ai-powered-adversaries-fight-fire-with-fire/
+
+【收集 Collection】
+--------------------------------------------------------------------------------
+27. AI驱动的企业数据渗出自动化 (AI-Driven Enterprise Data Exfiltration Automation)
+    首次收录: 2026-07-11
+    来源类型: 安全会议
+    来源链接: https://www.wwt.com/blog/the-ai-security-crossroads-black-hat-and-defcon-2025-show-whats-next
+
+28. 生成式AI无数据模型窃取 (Data-Free Model Extraction via Generative AI)
+    首次收录: 2026-07-11
+    来源类型: 论文
+    来源链接: https://www.usenix.org/conference/usenixsecurity25/presentation/ye-attacks
+
+【命令与控制 C2】
+--------------------------------------------------------------------------------
+29. AI驱动的模块化C2平台 (AI-Driven Modular C2 Platform)
+    首次收录: 2026-07-11
+    来源类型: 厂商公告
+    来源链接: https://www.crowdstrike.com/en-us/blog/ai-vs-ai-cybersecurity-arms-race/
+
+30. MCP协议驱动的AI工具滥用 (MCP Protocol-Driven AI Tool Abuse)
+    首次收录: 2026-07-11
+    来源类型: 厂商公告
+    来源链接: https://www.crowdstrike.com/en-us/blog/stop-ai-powered-adversaries-fight-fire-with-fire/
+
+【数据渗出 Exfiltration】
+--------------------------------------------------------------------------------
+31. AI助手文件数据窃取 (AI Assistant File Data Exfiltration)
+    首次收录: 2026-07-11
+    来源类型: 安全会议
+    来源链接: https://www.securitylab.ru/blog/company/kaspersky/356031.php
+
+32. Salesforce Einstein数据拦截 (Salesforce Einstein Data Interception)
+    首次收录: 2026-07-11
+    来源类型: 安全会议
+    来源链接: https://www.securitylab.ru/blog/company/kaspersky/356031.php
+
+【影响 Impact】
+--------------------------------------------------------------------------------
+33. Win-DDoS僵尸网络 (Win-DDoS Botnet via RPC)
+    首次收录: 2026-07-11
+    来源类型: 安全会议
+    来源链接: https://techintelpro.com/news/cybersecurity/ai/safebreach-labs-to-present-ai-and-windows-vulnerabilities-at-black-hat-usa-2025-def-con-33
+
+34. AI深度伪造声誉攻击 (AI Deepfake Reputation Attack)
+    首次收录: 2026-07-11
+    来源类型: 安全会议
+    来源链接: https://www.wwt.com/blog/the-ai-security-crossroads-black-hat-and-defcon-2025-show-whats-next
+
+================================================================================
+                           工具/框架类技术收录
+================================================================================
+
+35. HexStrike-AI - 多代理AI进攻性安全框架
+    首次收录: 2026-07-11
+    来源类型: GitHub项目
+    来源链接: https://github.com/hexstrike/hexstrike-ai
+    覆盖阶段: 全阶段 (侦察→利用→持久化→后渗透)
+
+36. Strix - 多Agent AI安全测试框架
+    首次收录: 2026-07-11
+    来源类型: GitHub项目
+    来源链接: https://github.com/usestrix/strix
+    覆盖阶段: 侦察、发现、执行、防御规避
+
+================================================================================
+                              备注
+================================================================================
+- 本清单用于AI自动化渗透测试技术情报追踪的增量比对
+- 下次运行时将读取本文件，仅输出清单中不存在的新增技术
+- 技术编号按首次收录顺序排列，不随阶段分类变化
+================================================================================
